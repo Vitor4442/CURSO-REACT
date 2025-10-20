@@ -1,0 +1,54 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Mouse Gamer",
+      "price": 129.9
+    },
+    {
+      "id": "2",
+      "name": "Teclado Mecânico",
+      "price": 249.99
+    },
+    {
+      "id": "3",
+      "name": "Headset USB",
+      "price": 199.5
+    },
+    {
+      "id": "1bd3",
+      "name": "Rx6600",
+      "price": "1500"
+    },
+    {
+      "id": "7e8a",
+      "name": "mouse mancer",
+      "price": "32"
+    },
+    {
+      "id": "80d9",
+      "name": "i3 5th",
+      "price": "34"
+    },
+    {
+      "id": "0dee",
+      "name": "mouse",
+      "price": "60"
+    },
+    {
+      "id": "cb5f",
+      "name": "camisa",
+      "price": "40"
+    },
+    {
+      "id": "c8b2",
+      "name": "calça",
+      "price": "32"
+    },
+    {
+      "id": "d662",
+      "name": "caneta ",
+      "price": "0,32"
+    }
+  ]
+}
